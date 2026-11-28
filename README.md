@@ -3,6 +3,8 @@
 ## What this is
 A small web page that lets a child manage a family Minecraft Bedrock server without a console: see who is online, add and remove friends on the allow list, save a backup, restart the server, and set the time, weather and spawn point. It also has a guide the child can print or share to get friends playing. It does not talk to the game server itself. It writes request files into a shared folder and reads the status and results that the server's supervisor process writes back ([ADR 0003](docs/adr/0003-file-based-control-channel.md)). Access is behind one shared PIN ([ADR 0004](docs/adr/0004-pin-login.md)).
 
+Licensed under the MIT License; see [LICENSE](LICENSE).
+
 ### How it fits together
 Three pieces share one folder, the control spool:
 

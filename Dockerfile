@@ -8,6 +8,7 @@ ENV UV_COMPILE_BYTECODE=1 \
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
+# uv_build needs every pyproject license-files entry in the build context.
 COPY LICENSE ./
 COPY src ./src
 RUN uv sync --frozen --no-dev --no-editable

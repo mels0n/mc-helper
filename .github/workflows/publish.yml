@@ -8,6 +8,7 @@ on:
       - 'src/**'
       - 'pyproject.toml'
       - 'uv.lock'
+      - 'LICENSE'
       - 'Dockerfile'
       - '.dockerignore'
       - '.github/workflows/publish.yml'
